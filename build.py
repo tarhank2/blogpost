@@ -179,7 +179,7 @@ def layout(pages, title, body, description=""):
 <body>
 <a class="skip" href="#main">skip to content</a>
 <header class="masthead">
-  <a class="wordmark" href="/">{esc(CONF['title'] or 'research')}</a>
+  <a class="wordmark" href="/">{esc(CONF['title'] or 'tarhank2')}</a>
   <nav>{nav}<a href="/feed.xml">feed</a></nav>
   <hr>
 </header>

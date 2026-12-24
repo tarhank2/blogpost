@@ -1,5 +1,5 @@
 # Site configuration (key = "value" pairs)
-# title left empty: no name is shown anywhere
+# title left empty: only the top-left wordmark (set in build.py) shows a name
 title    = ""
 tagline  = "notes on vulnerability research, reverse engineering and exploitation"
 author   = ""
