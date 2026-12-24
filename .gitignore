@@ -1,0 +1,5 @@
+/site/
+.obsidian/
+__pycache__/
+.DS_Store
+/content/drafts/

@@ -1,0 +1,7 @@
+# Site configuration (key = "value" pairs)
+# title left empty: no name is shown anywhere
+title    = ""
+tagline  = "notes on vulnerability research, reverse engineering and exploitation"
+author   = ""
+url      = "http://localhost:8000"
+note     = "written in vms that no longer exist · no tracking"

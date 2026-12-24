@@ -1,0 +1,1587 @@
+<div class="screen" role="img" aria-label="Animated ASCII art: dangling pointer, freed, not forgotten"><pre aria-hidden="true" style="--n:72;--fps:12;--still:10">
+
+
+
+                          DBEEFDEADBE
+                        BEEFDEADBEEFDEA
+                      EEFD    EEF    BEEF
+                      DEAD    DEA    FDEA
+                      DBEEFDEADBEEFDEADBE  <b>&lt;-- ptr          </b>
+                     EEFDEADBE  DEADBEEFDE
+                     DEADBEEFDEADBEEFDEADB
+                     DBEEFDEADBEEFDEADBEEF
+                     EFDEADBEEFDEADBEEFDEA
+                     EADB   DEAD   FDEA
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+                           BEEFDEADBEE
+                         EEFDEADBEEFDEAD
+                        FDE    EFD    EEFD
+                       EADB    EAD    DEAD
+                       BEEFDEADBEEFDEADBEEF <b>&lt;-- ptr         </b>
+                      EFDEADBEE  EADBEEFDEA
+                      EADBEEFDEADBEEFDEADBE
+                      BEEFDEADBEEFDEADBEEFD
+                      FDEADBEEFDEADBEEFDEAD
+                      ADB   DEAD   FDEA   EF
+                      EE     BE     DB     A
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+                              FDEADBEE
+                           FDEADBEEFDEADB
+                         DEADBEEFDEADBEEFD
+                        ADBE    ADB    EADB
+                        EEFD    EEF    BEEFD
+                        DEADBEEFDEADBEEFDEAD <b>&lt;-- ptr        </b>
+                       ADBEEFDEA  EEFDEADBEE
+                       EEFDEADBEEFDEADBEEFDE
+                       DEADBEEFDEADBEEFDEADB
+                       DB  FDEAD  EFDEA  EEFD
+                       E    DBE    ADB    EAD
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+                                ADBEEF
+                            EADBEEFDEADBE
+                           DBEEFDEADBEEFDEA
+                          EEF    BEE    DBEE
+                         FDEA  <b>@@</b>FDE  <b>@@</b>EFDEA
+                         ADBEEFDEADBEEFDEADBE <b>&lt;-- ptr       </b>
+                         EEFDEADB  FDEADBEEFD
+                        FDEADBEEFDEADBEEFDEAD
+                        ADBEEFDEADBEEFDEADBEEF
+                        E FDEADB EFDEAD EEFDEA
+                            BEE    DBE    ADB
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+
+                              DBEEFDEADBEE
+                            BEEFDEADBEEFDEAD
+                           EFD    EEF    BEEF
+                          DEAD  <b>@@</b>DEA  <b>@@</b>FDEAD
+                          DBEEFDEADBEEFDEADBEE <b>&lt;-- ptr      </b>
+                          EFDEADBE  DEADBEEFDE
+                          EADBEEFDEADBEEFDEADB
+                         DBEEFDEADBEEFDEADBEEFD
+                         EFDEADBEEFDEADBEEFDEAD
+                           DBEE   ADBE   EADB
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+
+                                EEFDEADBEE
+                             EEFDEADBEEFDEADB
+                            FDE    EFD    EEFD
+                           EADB  <b>@@</b>EAD  <b>@@</b>DEADB
+                           BEEFDEADBEEFDEADBEEF <b>&lt;-- ptr     </b>
+                           FDEADBEE  EADBEEFDEA
+                           ADBEEFDEADBEEFDEADBE
+                          BEEFDEADBEEFDEADBEEFDE
+                          FDEADBEEFDEADBEEFDEADB
+                           DBEE   ADBE   EADB
+                          .-F-----.E      E
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+
+                                 FDEADBEEFD
+                               DEADBEEFDEADBE
+                             EADB    EAD    DEA
+                            DBEEF  <b>@@</b>BEE  <b>@@</b>DBEE
+                            EFDEADBEEFDEADBEEFDE  <b>&lt;-- ptr   </b>
+                            EADBEEFDE  BEEFDEADB
+                            BEEFDEADBEEFDEADBEEF
+                           EFDEADBEEFDEADBEEFDEAD
+                           EADBEEFDEADBEEFDEADBEE
+                           BEEF  ADBEE  EADBE  DE
+                          .-D-----EF     EE     B
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+
+                                   EADBEEFD
+                                EADBEEFDEADBEE
+                              ADBEEFDEADBEEFDEAD
+                             BEEF    BEE    DBEE
+                             FDEA  <b>@@</b>FDE  <b>@@</b>EFDEA
+                             ADBEEFDEADBEEFDEADBE <b>&lt;-- ptr   </b>
+                             EEFDEADB  FDEADBEEFD
+                            FDEADBEEFDEADBEEFDEAD
+                            ADBEEFDEADBEEFDEADBEEF
+                            EEF  ADBEE  EADBE  DEA
+                          .-D-----EF     EE     BE
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+
+                                    ADBEEFDE
+                                 ADBEEFDEADBEEF
+                               DBEEFDEADBEEFDEAD
+                              EEFD    EEF    BEEF
+                              DEAD  <b>@@</b>DEA  <b>@@</b>FDEAD
+                              DBEEFDEADBEEFDEADBEE <b>&lt;-- ptr  </b>
+                              EFDEADBE  DEADBEEFDE
+                             DEADBEEFDEADBEEFDEADB
+                             DBEEFDEADBEEFDEADBEEFD
+                             E  EADBE  DEADB  FDEAD
+                          .-------EF     EE     BE
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+
+                                     BEEFDEAD
+                                  BEEFDEADBEEFDE
+                                EEFDEADBEEFDEADBE
+                               FDEA    FDE    EFDE
+                               ADBE  <b>@@</b>ADB  <b>@@</b>EADBE
+                               EEFDEADBEEFDEADBEEFD <b>&lt;-- ptr </b>
+                              FDEADBEEF  ADBEEFDEAD
+                              ADBEEFDEADBEEFDEADBEE
+                              EEFDEADBEEFDEADBEEFDE
+                                ADBEE  EADBE  DEADB
+                          .------EFD    EEF    BEE
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+
+                                     BEEFDEAD
+                                  BEEFDEADBEEFDE
+                                 EFDEADBEEFDEADBEE
+                                DEAD    DEA    FDEA
+                                DBEE  <b>@@</b>DBE  <b>@@</b>ADBE
+                               EEFDEADBEEFDEADBEEFDE <b>&lt;-- ptr</b>
+                               DEADBEEFD  DBEEFDEADB
+                               DBEEFDEADBEEFDEADBEEF
+                               EFDEADBEEFDEADBEEFDEA
+                                ADBEE  EADBE  DEADB
+                          .------EF     EE     BE
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+
+                                      EEFDEADB
+                                   EEFDEADBEEFDEA
+                                 EFDEADBEEFDEADBEEF
+                                 EADB    EAD    DEAD
+                                DBEEF  <b>@@</b>BEE  <b>@@</b>DBEE
+                                EFDEADBEEFDEADBEEFDE  <b>&lt;-- pt</b>
+                                EADBEEFDE  BEEFDEADB
+                                BEEFDEADBEEFDEADBEEFD
+                               EFDEADBEEFDEADBEEFDEAD
+                                ADBE   EADB   DEAD  E
+                          .------EF     EE     BE
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+
+                                      EFDEADBEEF
+                                   EFDEADBEEFDEADB
+                                  DEA    FDE    EFDE
+                                 ADBE  <b>@@</b>ADB  <b>@@</b>EADB
+                                 EEFDEADBEEFDEADBEEFD <b>&lt;-- pt</b>
+                                 DEADBEEF()ADBEEFDEAD
+                                ADBEEFDEADBEEFDEADBEE
+                                EEFDEADBEEFDEADBEEFDE
+                                DEADBEEFDEADBEEFDEADB
+                                DBEE  EADBE  DEADB  FD
+                          .------FD     EF     EE
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+
+                                      EFDEADBEEFD
+                                    FDEADBEEFDEADBE
+                                  DEAD    DEA    FDE
+                                  DBEE  <b>@@</b>DBE  <b>@@</b>ADBE
+                                 EEFDEADBEEFDEADBEEFD  <b>&lt;-- p</b>
+                                 DEADBEEFD()DBEEFDEAD
+                                 DBEEFDEADBEEFDEADBEEF
+                                 EFDEADBEEFDEADBEEFDEA
+                                 EADBEEFDEADBEEFDEADBE
+                                DBE   EADB   DEAD   FD
+                          .------F.     E      E
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+
+                                      EFDEADBEEFDE
+                                    FDEADBEEFDEADBEE
+                                   EAD    DEA    FDEA
+                                  DBEE <b>@@ </b>DBE <b>@@ </b>ADBEE
+                                  EFDEADBEEFDEADBEEFDE <b>&lt;-- p</b>
+                                  EADBEEFD()DBEEFDEADB
+                                 DBEEFDEADBEEFDEADBEEF
+                                 EFDEADBEEFDEADBEEFDEA
+                                 EADBEEFDEADBEEFDEADBEE
+                                 BE   EADB   DEAD   FDE
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+                                         FDEADB
+                                      FDEADBEEFDEAD
+                                    DEADBEEFDEADBEEF
+                                   ADBE    ADB    EAD
+                                  BEEFD <b>@@ </b>EEF <b>@@ </b>BEEF
+                                  FDEADBEEFDEADBEEFDEA  <b>&lt;-- </b>
+                                  ADBEEFDEA()EEFDEADBE
+                                  EEFDEADBEEFDEADBEEFD
+                                 FDEADBEEFDEADBEEFDEADB
+                                 ADB EFDEAD EEFDEA BEEF
+                                 E    ADB    EAD    DEA
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+                                        EFDEADBE
+                                     EFDEADBEEFDEAD
+                                    DEADBEEFDEADBEEFD
+                                   ADBE    ADB    EADB
+                                  BEEFD <b>@@ </b>EEF <b>@@ </b>BEEF
+                                  FDEADBEEFDEADBEEFDEA  <b>&lt;-- </b>
+                                  ADBEEFDEA()EEFDEADBEE
+                                  EEFDEADBEEFDEADBEEFDE
+                                  DEADBEEFDEADBEEFDEADB
+                                 AD  EFDEA  EEFDE  BEEF
+                                 E    ADB    EAD    DEA
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+                                       EEFDEADBEEF
+                                     EFDEADBEEFDEADB
+                                    DEA    FDE    EFD
+                                   ADBE <b>@@ </b>ADB <b>@@ </b>EADB
+                                  BEEFDEADBEEFDEADBEEF  <b>&lt;-- </b>
+                                  FDEADBEEF()ADBEEFDEAD
+                                  ADBEEFDEADBEEFDEADBEE
+                                  EEFDEADBEEFDEADBEEFDE
+                                  DEADBEEFDEADBEEFDEADB
+                                     EFDE   EEFD   BEEF
+                                      AD     EA     DE
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+                                       EFDEADBEEFD
+                                     FDEADBEEFDEADBE
+                                   DEAD    DEA    FDEA
+                                   DBEE <b>@@ </b>DBE <b>@@ </b>ADBE
+                                   EFDEADBEEFDEADBEEFD  <b>&lt;-- </b>
+                                  DEADBEEFD()DBEEFDEADB
+                                  DBEEFDEADBEEFDEADBEEF
+                                  EFDEADBEEFDEADBEEFDEA
+                                  EADBEEFDEADBEEFDEADBE
+                                     FDEA   EFDE   EEFD
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+                                         EEFDEAD
+                                      EEFDEADBEEFDE
+                                    EFDEADBEEFDEADBEE
+                                   DEAD    DEA    FDEA
+                                   DBEE <b>@@ </b>DBE <b>@@ </b>ADBE
+                         <b>ptr --&gt;  </b>EEFDEADBEEFDEADBEEFDE
+                                  DEADBEEFD()DBEEFDEADB
+                                  DBEEFDEADBEEFDEADBEEF
+                                  EFDEADBEEFDEADBEEFDEA
+                                    DBEEF  ADBEE  EADBE
+                                     FDE    EFD    EEF
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+                                        BEEFDEADB
+                                     BEEFDEADBEEFDEA
+                                    EFD    EEF    BEE
+                                   DEAD <b>@@ </b>DEA <b>@@ </b>FDEA
+                         <b>ptr --&gt;  </b>ADBEEFDEADBEEFDEADBE
+                                  EEFDEADBE()DEADBEEFD
+                                  DEADBEEFDEADBEEFDEADB
+                                  DBEEFDEADBEEFDEADBEEF
+                                  EFDEADBEEFDEADBEEFDEA
+                                 D  DBEEF  ADBEE  EADBE
+                                     FD     EF     EE
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+                                       BEEFDEADBE
+                                    BEEFDEADBEEFDEAD
+                                   EFDE    EFD    EEF
+                                  DEADB <b>@@ </b>EAD <b>@@ </b>DEAD
+                         <b>ptr --&gt;  </b>DBEEFDEADBEEFDEADBEE
+                                  EFDEADBEE()EADBEEFDE
+                                  EADBEEFDEADBEEFDEADB
+                                 DBEEFDEADBEEFDEADBEEFD
+                                 EFDEADBEEFDEADBEEFDEAD
+                                    BEEF   DBEE   ADBE
+                                     DE     FD     EF
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+                                           EE
+                                      DBEEFDEADBEE
+                                    BEEFDEADBEEFDEAD
+                                   EFD    EEF    BEEF
+                                  DEAD <b>@@ </b>DEA <b>@@ </b>FDEAD
+                        <b>ptr --&gt;   </b>DBEEFDEADBEEFDEADBEE
+                                  EFDEADBE()DEADBEEFDE
+                                 DEADBEEFDEADBEEFDEADB
+                                 DBEEFDEADBEEFDEADBEEF
+                                 EFDEADBEEFDEADBEEFDEAD
+                                    BEE    DBE    ADB
+
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+                                        ADBEEF
+                                     ADBEEFDEADBEE
+                                   DBEEFDEADBEEFDEAD
+                                  EEFD    EEF    BEEF
+                                 FDEAD <b>@@ </b>DEA <b>@@ </b>FDEA
+                        <b>ptr --&gt;  </b>ADBEEFDEADBEEFDEADBE
+                                 EEFDEADBE()DEADBEEFDE
+                                 DEADBEEFDEADBEEFDEADB
+                                 DBEEFDEADBEEFDEADBEEF
+                                E  DEADB  FDEAD  EFDEA
+                                    BEE    DBE    ADB
+
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+                                       ADBEEFDE
+                                    ADBEEFDEADBEEF
+                                  DBEEFDEADBEEFDEAD
+                                 EEFD    EEF    BEEF
+                                 DEAD <b>@@ </b>DEA <b>@@ </b>FDEAD
+                       <b>ptr --&gt;   </b>DBEEFDEADBEEFDEADBEE
+                                EEFDEADBE  DEADBEEFDE
+                                DEADBEEFDEADBEEFDEADB
+                                DBEEFDEADBEEFDEADBEEF
+                                E  EADBE  DEADB  FDEAD
+                                    EE     BE     DB
+
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+                                      EADBEEFDE
+                                   EADBEEFDEADBEE
+                                 ADBE    ADB    EAD
+                                 EEFD <b>@@ </b>EEF <b>@@ </b>BEEF
+                       <b>ptr --&gt;  </b>FDEADBEEFDEADBEEFDEA
+                                ADBEEFDEA  EEFDEADBE
+                                EEFDEADBEEFDEADBEEFD
+                                DEADBEEFDEADBEEFDEADB
+                               ADBEEFDEADBEEFDEADBEEF
+                               E  DEADB  FDEAD  EFDEA
+                                    EE     BE     DB
+
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+                                     DEADBEEFD
+                                  DEADBEEFDEADBEE
+                                 ADB    EAD    DEA
+                                BEEF <b>@@ </b>BEE <b>@@ </b>DBEE
+                      <b>ptr --&gt;  </b>EFDEADBEEFDEADBEEFDE
+                               EADBEEFDE  BEEFDEADBE
+                               BEEFDEADBEEFDEADBEEFD
+                               FDEADBEEFDEADBEEFDEAD
+                               ADBEEFDEADBEEFDEADBEE
+                               E  DEADB  FDEAD  EFDE
+                              F     EE     BE     DB
+
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+                                    DEADBEEFD
+                                 DEADBEEFDEADBEE
+                                ADB    EAD    DEA
+                               BEEF <b>@@ </b>BEE <b>@@ </b>DBEE
+                     <b>ptr --&gt;   </b>FDEADBEEFDEADBEEFDEA
+                               ADBEEFDE  BEEFDEADBE
+                              BEEFDEADBEEFDEADBEEFD
+                              FDEADBEEFDEADBEEFDEAD
+                              ADBEEFDEADBEEFDEADBEE
+                              EE  EADBE  DEADB  FDEA
+                                   EE     BE     DB
+
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+                                   FDEADBEEFD
+                                 DEADBEEFDEADBE
+                               EAD    DEA    FDEA
+                              DBEE <b>@@ </b>DBE <b>@@ </b>ADBE
+                    <b>ptr --&gt;   </b>EFDEADBEEFDEADBEEFDE
+                              EADBEEFD  DBEEFDEADB
+                              BEEFDEADBEEFDEADBEEF
+                             EFDEADBEEFDEADBEEFDEA
+                             EADBEEFDEADBEEFDEADBEE
+                             BE   EADB   DEAD   FDE
+                             F     EE     BE     DB
+
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+                                   FDEADBEE
+                                FDEADBEEFDEADB
+                              DEA    FDE    EFDE
+                             ADBE <b>@@ </b>ADB <b>@@ </b>EADB
+                   <b>ptr --&gt;   </b>EEFDEADBEEFDEADBEEFD
+                             DEADBEEF  ADBEEFDEAD
+                             DBEEFDEADBEEFDEADBEE
+                            EEFDEADBEEFDEADBEEFDE
+                            DEADBEEFDEADBEEFDEADBE
+                            DBE  DEADB  FDEAD  EFD
+                            EF     EE     BE     D
+
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+                                  FDEADBEE
+                               FDEADBEEFDEADB
+                             DEADBEEFDEADBEEFDE
+                             DBEE    DBE    ADB
+                            EEFDE <b>@@ </b>EFD <b>@@ </b>EEFD
+                   <b>ptr --&gt;  </b>DEADBEEFDEADBEEFDEAD
+                            DBEEFDEAD  EFDEADBEE
+                            EFDEADBEEFDEADBEEFDE
+                           DEADBEEFDEADBEEFDEADBE
+                           DBEE  EADBE  DEADB  FD
+                           EFD    EEF    BEE    D
+
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+                                  FDEADB
+                              EFDEADBEEFDEAD
+                             DEADBEEFDEADBEEF
+                            ADB    EAD    DEAD
+                           BEEF <b>@@ </b>BEE <b>@@ </b>DBEEF
+                 <b>ptr --&gt;   </b>FDEADBEEFDEADBEEFDEA
+                           ADBEEFDE  BEEFDEADBE
+                           EEFDEADBEEFDEADBEEFD
+                          FDEADBEEFDEADBEEFDEADB
+                          ADBEE DEADBE FDEADB EF
+                           EFD    EEF    BEE
+
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+                                   DE
+                              EFDEADBEEFDE
+                            FDEADBEEFDEADBEE
+                           EAD    DEA    FDEA
+                          DBEE <b>@@ </b>DBE <b>@@ </b>ADBEE
+                <b>ptr --&gt;   </b>EFDEADBEEFDEADBEEFDE
+                          EADBEEFD  DBEEFDEADB
+                          BEEFDEADBEEFDEADBEEF
+                         EFDEADBEEFDEADBEEFDEAD
+                         EADBEEFDEADBEEFDEADBEE
+                          EEFD   BEEF   DBEE
+
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+                             EFDEADBEEFD
+                           FDEADBEEFDEADBEE
+                          EAD    DEA    FDEA
+                         DBEE <b>@@ </b>DBE <b>@@ </b>ADBEE
+               <b>ptr --&gt;   </b>EFDEADBEEFDEADBEEFDE
+                         EADBEEFD  DBEEFDEADB
+                         BEEFDEADBEEFDEADBEEF
+                        EFDEADBEEFDEADBEEFDEA
+                        EADBEEFDEADBEEFDEADBEE
+                          EFDE   EEFD   BEEF
+                           A      E      D
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+                             EFDEADBEE
+                           FDEADBEEFDEADB
+                         DEA    FDE    EFD
+                        ADBE <b>@@ </b>ADB <b>@@ </b>EADB
+              <b>ptr --&gt;   </b>EEFDEADBEEFDEADBEEFD
+                        DEADBEEF  ADBEEFDEAD
+                       ADBEEFDEADBEEFDEADBEE
+                       EEFDEADBEEFDEADBEEFDE
+                       DEADBEEFDEADBEEFDEADB
+                         EEFDE  BEEFD  DBEEF
+                          EA     DE     FD
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+                             EFDEADB
+                          EFDEADBEEFDEA
+                        FDEADBEEFDEADBEEF
+                       EADB    EAD    DEAD
+                       BEEF <b>@@ </b>BEE <b>@@ </b>DBEEF
+             <b>ptr --&gt;   </b>FDEADBEEFDEADBEEFDEA
+                      EADBEEFDE  BEEFDEADBE
+                      BEEFDEADBEEFDEADBEEFD
+                      FDEADBEEFDEADBEEFDEAD
+                      A BEEFDE DBEEFD ADBEE
+                          EA     DE     FD
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+                          FDEADBEEFDE
+                        DEADBEEFDEADBEE
+                      EADB    EAD    DEAD
+                      BEEF    BEE    DBEE
+            <b>ptr --&gt;   </b>FDEADBEEFDEADBEEFDE
+                     EADBEEFDE()BEEFDEADBE
+                     BEEFDEADBEEFDEADBEEFD
+                     FDEADBEEFDEADBEEFDEAD
+                     ADBEEFDEADBEEFDEADBEE
+                         EAD    DEA    FDE
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+                         EFDEADBEEFD
+                       FDEADBEEFDEADBE
+                     DEAD    DEA    FDE
+                     DBEE    DBE    ADBE
+           <b>ptr --&gt;  </b>EEFDEADBEEFDEADBEEFD
+                    DEADBEEFD()DBEEFDEADB
+                    DBEEFDEADBEEFDEADBEEF
+                    EFDEADBEEFDEADBEEFDEA
+                    EADBEEFDEADBEEFDEADBE
+                   DBE  DEAD   FDEA   EFD
+                   E      E      B      D
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+                         EFDEADBE
+                      EFDEADBEEFDEAD
+                     DEADBEEFDEADBEEFD
+                    ADBE    ADB    EADB
+                   BEEFD    EEF    BEEF
+          <b>ptr --&gt;  </b>FDEADBEEFDEADBEEFDEA
+                   ADBEEFDEA()EEFDEADBEE
+                   EEFDEADBEEFDEADBEEFDE
+                   DEADBEEFDEADBEEFDEADB
+                  ADBE  DEADB  FDEAD  EF
+                  EE     BE     DB     A
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+                         FDEADB
+                      FDEADBEEFDEAD
+                    DEADBEEFDEADBEEF
+                   ADBE    ADB    EAD
+                  BEEFD <b>@@ </b>EEF <b>@@ </b>BEEF
+         <b>ptr --&gt;  </b>FDEADBEEFDEADBEEFDEA
+                  ADBEEFDEA()EEFDEADBE
+                  EEFDEADBEEFDEADBEEFDE
+                 FDEADBEEFDEADBEEFDEADB
+                 ADBEE DEADBE FDEADB EF
+                 EEF    BEE    DBE    A
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+
+                     EFDEADBEEFDE
+                   FDEADBEEFDEADBEE
+                  EADB    EAD    DEA
+                 DBEEF <b>@@ </b>BEE <b>@@ </b>DBEE
+        <b>ptr --&gt;  </b>EFDEADBEEFDEADBEEFDE
+                 EADBEEFDE()BEEFDEADB
+                 BEEFDEADBEEFDEADBEEF
+                EFDEADBEEFDEADBEEFDEAD
+                EADBEEFDEADBEEFDEADBEE
+                 EEF    BEE    DBE
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+
+                     EFDEADBEEF
+                  EFDEADBEEFDEADBE
+                 DEAD    DEA    FDE
+                ADBEE <b>@@ </b>DBE <b>@@ </b>ADBE
+       <b>ptr --&gt;  </b>EEFDEADBEEFDEADBEEFD
+                DEADBEEFD()DBEEFDEAD
+                DBEEFDEADBEEFDEADBEE
+               EEFDEADBEEFDEADBEEFDEA
+               DEADBEEFDEADBEEFDEADBE
+                BEEF   DBEE   ADBE
+                  E      D.-----F-.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+
+                    EFDEADBEEF
+                  FDEADBEEFDEADB
+                DEA    FDE    EFDE
+               ADBE <b>@@ </b>ADB <b>@@ </b>EADBE
+     <b>ptr --&gt;   </b>EEFDEADBEEFDEADBEEFD
+               DEADBEEF()ADBEEFDEAD
+               DBEEFDEADBEEFDEADBEE
+              EEFDEADBEEFDEADBEEFDEA
+              DEADBEEFDEADBEEFDEADBE
+                EEFD   BEEF   DBEE
+                 EA     DE.----FD-.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+
+                    EFDEADBE
+                 EFDEADBEEFDEAD
+               FDEADBEEFDEADBEEFD
+               ADBE    ADB    EADB
+              BEEFD <b>@@ </b>EEF <b>@@ </b>BEEF
+     <b>ptr --&gt;  </b>FDEADBEEFDEADBEEFDEA
+              ADBEEFDEA()EEFDEADBE
+              EEFDEADBEEFDEADBEEFDE
+             FDEADBEEFDEADBEEFDEADB
+               BEEFD  DBEEF  ADBEE
+                 EA     DE.----FD-.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+
+                   EEFDEADB
+                EEFDEADBEEFDEA
+               FDEADBEEFDEADBEEF
+              EADB    EAD    DEAD
+             DBEEF <b>@@ </b>BEE <b>@@ </b>DBEE
+    <b>ptr --&gt;  </b>EFDEADBEEFDEADBEEFDE
+             EADBEEFDE()BEEFDEADB
+             BEEFDEADBEEFDEADBEEFD
+            EFDEADBEEFDEADBEEFDEAD
+            E  BEEFD  DBEEF  ADBEE
+                DEA    FDE.---EFD-.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+
+                  EEFDEADB
+               EEFDEADBEEFDEA
+              FDEADBEEFDEADBEEF
+             EADB    EAD    DEAD
+            DBEEF <b>@@ </b>BEE <b>@@ </b>DBEE
+   <b>ptr --&gt;  </b>EFDEADBEEFDEADBEEFDE
+            EADBEEFDE()BEEFDEADBE
+            BEEFDEADBEEFDEADBEEFD
+            FDEADBEEFDEADBEEFDEAD
+           EA  EEFDE  BEEFD ADBEE
+                EA     DE .---FD--.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+
+                  EEFDEADB
+               EEFDEADBEEFDEA
+             EFDEADBEEFDEADBEE
+            DEAD    DEA    FDEA
+            DBEE <b>@@ </b>DBE <b>@@ </b>ADBE
+  <b>ptr --&gt;  </b>EEFDEADBEEFDEADBEEFDE
+           DEADBEEFD()DBEEFDEADB
+           DBEEFDEADBEEFDEADBEEF
+           EFDEADBEEFDEADBEEFDEA
+           E  BEEFD  DBEEF  ADBE
+          D     EA     DE .---FD--.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+
+                 BEEFDEAD
+              BEEFDEADBEEFDE
+            EEFDEADBEEFDEADBEE
+           FDEA    FDE    EFDE
+           ADBE <b>@@ </b>ADB <b>@@ </b>EADBE
+ <b>ptr --&gt;   </b>EEFDEADBEEFDEADBEEFD
+           DEADBEEF()ADBEEFDEAD
+          ADBEEFDEADBEEFDEADBEE
+          EEFDEADBEEFDEADBEEFDEA
+          DE  BEEFD  DBEEF  ADBE
+          D    DEA    FDE .--EFD--.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+
+               DBEEFDEADB
+             BEEFDEADBEEFDEA
+           EEFD    EEF    BEE
+           DEAD <b>@@ </b>DEA <b>@@ </b>FDEA
+ <b>ptr --&gt;  </b>ADBEEFDEADBEEFDEADBE
+          EEFDEADBE  DEADBEEFD
+          DEADBEEFDEADBEEFDEADB
+          DBEEFDEADBEEFDEADBEEF
+          EFDEADBEEFDEADBEEFDEA
+         DE   EEFD   BEEF   DBE
+         D     EA     DE  .--FD---.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+
+              ADBEEFDEADB
+            DBEEFDEADBEEFDE
+           EEF    BEE    DBEE
+          FDEA <b>@@ </b>FDE <b>@@ </b>EFDE
+<b>ptr --&gt;   </b>ADBEEFDEADBEEFDEADBE
+          EEFDEADB  FDEADBEEFD
+         FDEADBEEFDEADBEEFDEAD
+         ADBEEFDEADBEEFDEADBEE
+         EEFDEADBEEFDEADBEEFDE
+         DE   EEFD   BEEF   DBE
+         D     EA     D   .--F----.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+
+             EADBEEFDEADB
+           ADBEEFDEADBEEFDE
+          BEEF    BEE    DBE
+         EFDEA <b>@@ </b>FDE <b>@@ </b>EFDE
+<b>ptr --&gt;  </b>EADBEEFDEADBEEFDEADB
+         BEEFDEADB  FDEADBEEF
+         FDEADBEEFDEADBEEFDEAD
+         ADBEEFDEADBEEFDEADBEE
+        BEEFDEADBEEFDEADBEEFDE
+        FD    EEF    BEE    DB
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+                ADBEEF
+            EADBEEFDEADBE
+           DBEEFDEADBEEFDEA
+          EEF    BEE    DBEE
+         FDEA <b>@@ </b>FDE <b>@@ </b>EFDEA
+<b>tr --&gt;   </b>ADBEEFDEADBEEFDEADBE
+         EEFDEADB  FDEADBEEFD
+         DEADBEEFDEADBEEFDEAD
+        ADBEEFDEADBEEFDEADBEEF
+        EEF EADBEE DEADBE FDEA
+        DE    EFD    EEF    BE
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+               EADBEEFD
+            EADBEEFDEADBEE
+          ADBEEFDEADBEEFDEA
+         BEEF    BEE    DBEE
+         FDEA <b>@@ </b>FDE <b>@@ </b>EFDEA
+<b>tr --&gt;   </b>ADBEEFDEADBEEFDEADBE
+        BEEFDEADB  FDEADBEEFD
+        FDEADBEEFDEADBEEFDEAD
+        ADBEEFDEADBEEFDEADBEE
+        EEF  ADBEE  EADB   DEA
+        D     EF     EE     BE
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+             FDEADBEEFDE
+           DEADBEEFDEADBEE
+          ADB    EAD    DEA
+         BEEF <b>@@ </b>BEE <b>@@ </b>DBEE
+<b>tr --&gt;   </b>FDEADBEEFDEADBEEFDEA
+        EADBEEFDE  BEEFDEADBE
+        BEEFDEADBEEFDEADBEEFD
+        FDEADBEEFDEADBEEFDEAD
+        ADBEEFDEADBEEFDEADBEE
+        EE   ADBE   EADB   DE
+       F      E      E      B
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+
+             DEADBEEFDEA
+           EADBEEFDEADBEEF
+         ADBE    ADB    EADB
+         EEFD <b>@@ </b>EEF <b>@@ </b>BEEF
+<b>tr --&gt;   </b>DEADBEEFDEADBEEFDEA
+        ADBEEFDEA  EEFDEADBEE
+        EEFDEADBEEFDEADBEEFDE
+        DEADBEEFDEADBEEFDEADB
+        DBEEFDEADBEEFDEADBEEF
+        E    DBE    ADB    EA
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+               FDEADBE
+            FDEADBEEFDEAD
+          DEADBEEFDEADBEEFD
+         ADBE    ADB    EADB
+         EEFD <b>@@ </b>EEF <b>@@ </b>BEEF
+        FDEADBEEFDEADBEEFDEAD <b>&lt;-- ptr                       </b>
+        ADBEEFDEA  EEFDEADBEE
+        EEFDEADBEEFDEADBEEFDE
+        DEADBEEFDEADBEEFDEADB
+        DB EFDEAD EEFDEA BEEF
+       EE    DBE    ADB    EAD
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+              EFDEADBEE
+           EFDEADBEEFDEADB
+          DEA    FDE    EFD
+         ADBE <b>@@ </b>ADB <b>@@ </b>EADB
+         EEFDEADBEEFDEADBEEFD <b>&lt;-- ptr                       </b>
+         DEADBEEF  ADBEEFDEAD
+        ADBEEFDEADBEEFDEADBEE
+        EEFDEADBEEFDEADBEEFDE
+        DEADBEEFDEADBEEFDEADB
+        D   FDEA   EFDE   EEFD
+             DB     AD     EA
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+              FDEADBEEFD
+           FDEADBEEFDEADBEE
+          EAD    DEA    FDEA
+         DBEE <b>@@ </b>DBE <b>@@ </b>ADBEE
+         EFDEADBEEFDEADBEEFDE <b>&lt;-- ptr                       </b>
+         EADBEEFD  DBEEFDEADB
+         BEEFDEADBEEFDEADBEEF
+        EFDEADBEEFDEADBEEFDEAD
+        EADBEEFDEADBEEFDEADBEE
+        B   DEAD   FDEA   EFDE
+             B      D      A
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+                  DE
+             EFDEADBEEFDE
+           FDEADBEEFDEADBEE
+          EADB    EAD    DEA
+         DBEEF <b>@@ </b>BEE <b>@@ </b>DBEE
+         EFDEADBEEFDEADBEEFDE  <b>&lt;-- ptr                      </b>
+         EADBEEFDE  BEEFDEADB
+         BEEFDEADBEEFDEADBEEFD
+         FDEADBEEFDEADBEEFDEAD
+        EADBEEFDEADBEEFDEADBEE
+            DEA    FDE    EFD
+
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+                 FDEADB
+             EFDEADBEEFDEA
+           FDEADBEEFDEADBEEF
+          EADB    EAD    DEAD
+          BEEF  <b>@@</b>BEE  <b>@@</b>DBEEF
+          FDEADBEEFDEADBEEFDEA <b>&lt;-- ptr                      </b>
+         EADBEEFDE  BEEFDEADBE
+         BEEFDEADBEEFDEADBEEFD
+         FDEADBEEFDEADBEEFDEAD
+          DBEEFD ADBEEF EADBEE
+            DE     FD     EF
+
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+                FDEADBEE
+             FDEADBEEFDEADB
+            EADBEEFDEADBEEFDE
+           DBEE    DBE    ADBE
+          EEFDE  <b>@@</b>EFD  <b>@@</b>EEFD
+          DEADBEEFDEADBEEFDEAD  <b>&lt;-- ptr                     </b>
+          DBEEFDEAD()EFDEADBEEF
+          EFDEADBEEFDEADBEEFDEA
+          EADBEEFDEADBEEFDEADBE
+          BEEFD  DBEEF  ADBEE
+           DEA    FDE    EFD
+
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+                FDEADBEEF
+              DEADBEEFDEADBE
+            EAD    DEA    FDEA
+           DBEE  <b>@@</b>DBE  <b>@@</b>ADBE
+           EFDEADBEEFDEADBEEFDE <b>&lt;-- ptr                     </b>
+           EADBEEFD()DBEEFDEADB
+           BEEFDEADBEEFDEADBEEF
+          EFDEADBEEFDEADBEEFDEA
+          EADBEEFDEADBEEFDEADBEE
+          BEEFD  DBEEF  ADBEE  E
+           DEA    FD     EF
+
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+                 DEADBEEFD
+              DEADBEEFDEADBEE
+             ADB    EAD    DEA
+            BEEF  <b>@@</b>BEE  <b>@@</b>DBEE
+            FDEADBEEFDEADBEEFDEA <b>&lt;-- ptr                    </b>
+           EADBEEFDE()BEEFDEADBE
+           BEEFDEADBEEFDEADBEEFD
+           FDEADBEEFDEADBEEFDEAD
+           ADBEEFDEADBEEFDEADBEE
+           EEF   DBEE   ADBE   E
+           DE     FD     EF     E
+
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|,    \|/ \|,    |               |     \|/   \|,  \|/
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+                  ADBEEFDEA
+               ADBEEFDEADBEEFD
+              BEE    DBE    ADB
+             EFDE  <b>@@</b>EFD  <b>@@</b>EEFD
+            DEADBEEFDEADBEEFDEAD  <b>&lt;-- ptr                   </b>
+            DBEEFDEAD()EFDEADBEE
+            EFDEADBEEFDEADBEEFDEA
+            EADBEEFDEADBEEFDEADBE
+            BEEFDEADBEEFDEADBEEFD
+           EFD   BEEF   DBEE   AD
+           EA     DE     FD     E
+
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+                  ADBEEFDEAD
+                DBEEFDEADBEEFD
+              BEEF    BEE    DBE
+              FDEA  <b>@@</b>FDE  <b>@@</b>EFDE
+             EADBEEFDEADBEEFDEADB  <b>&lt;-- ptr                  </b>
+             BEEFDEADB()FDEADBEEF
+             FDEADBEEFDEADBEEFDEA
+             ADBEEFDEADBEEFDEADBEE
+            BEEFDEADBEEFDEADBEEFDE
+            FD  DBEEF  ADBEE  EADB
+            A     DE     F      E
+
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+                    BEEFDEAD
+                 BEEFDEADBEEFDE
+               EEFD    EEF    BEE
+               DEAD  <b>@@</b>DEA  <b>@@</b>FDEA
+              ADBEEFDEADBEEFDEADBE  <b>&lt;-- ptr                 </b>
+              EEFDEADBE()DEADBEEFD
+              DEADBEEFDEADBEEFDEAD
+              DBEEFDEADBEEFDEADBEEF
+             EEFDEADBEEFDEADBEEFDEA
+             D  DBEEF  ADBEE  EADBE
+                 FD     EF     EE
+
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+                     EFDEADBE
+                  EFDEADBEEFDEAD
+                FDEADBEEFDEADBEEFD
+                ADB    EAD    DEAD
+               BEEF  <b>@@</b>BEE  <b>@@</b>DBEEF
+               FDEADBEEFDEADBEEFDEA <b>&lt;-- ptr                 </b>
+               ADBEEFDE()BEEFDEADBE
+               EEFDEADBEEFDEADBEEFD
+              FDEADBEEFDEADBEEFDEADB
+               DBEEFD ADBEEF EADBE
+                 DE     FD     EF
+
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+                       DEADBE
+                   FDEADBEEFDEADB
+                  EADBEEFDEADBEEFD
+                 DBEE    DBE    ADB
+                EEFDE  <b>@@</b>EFD  <b>@@</b>EEFD
+                DEADBEEFDEADBEEFDEAD  <b>&lt;-- ptr               </b>
+                DBEEFDEAD()EFDEADBEE
+                EFDEADBEEFDEADBEEFDE
+               DEADBEEFDEADBEEFDEADBE
+               DBEEFD ADBEEF EADBEE D
+                FDE    EFD    EEF
+
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+                          DB
+                     EADBEEFDEADB
+                   ADBEEFDEADBEEFDE
+                  BEEF    BEE    DBE
+                 EFDEA  <b>@@</b>FDE  <b>@@</b>EFDE
+                 EADBEEFDEADBEEFDEADB  <b>&lt;-- ptr              </b>
+                 BEEFDEADB()FDEADBEEF
+                 FDEADBEEFDEADBEEFDEA
+                EADBEEFDEADBEEFDEADBEE
+                BEEFDEADBEEFDEADBEEFDE
+                FDE    EFD    EEF    B
+
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+                       BEEFDEADBEE
+                    BEEFDEADBEEFDEAD
+                   EFDE    EFD    EEF
+                  DEADB  <b>@@</b>EAD  <b>@@</b>DEAD
+                  DBEEFDEADBEEFDEADBEE  <b>&lt;-- ptr             </b>
+                  EFDEADBEE()EADBEEFDE
+                  EADBEEFDEADBEEFDEADB
+                  BEEFDEADBEEFDEADBEEFD
+                 EFDEADBEEFDEADBEEFDEAD
+                 EA   EFDE   EEFD   BEE
+                 B      D      A     DE
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+                         EFDEADBEE
+                      EFDEADBEEFDEAD
+                     DEA    FDE    EFD
+                    ADBE  <b>@@</b>ADB  <b>@@</b>EADB
+                   BEEFDEADBEEFDEADBEEF  <b>&lt;-- ptr            </b>
+                   FDEADBEEF()ADBEEFDEA
+                   ADBEEFDEADBEEFDEADBEE
+                   EEFDEADBEEFDEADBEEFDE
+                   DEADBEEFDEADBEEFDEADB
+                  A  EEFDE  BEEFD  DBEEF
+                       AD     EA     DE
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+
+
+                           DEADBEE
+                        DEADBEEFDEADB
+                      EADBEEFDEADBEEFDE
+                     DBEE    DBE    ADBE
+                    EEFDE  <b>@@</b>EFD  <b>@@</b>EEFD
+                    DEADBEEFDEADBEEFDEAD  <b>&lt;-- ptr           </b>
+                    DBEEFDEAD()EFDEADBEEF
+                    EFDEADBEEFDEADBEEFDEA
+                    EADBEEFDEADBEEFDEADBE
+                     EEFDE  BEEFD  DBEEF
+                      EAD    DEA    FDE
+
+                          .-------.
+                        .'         '.
+                       /   R . I . P  \
+                      |               |
+                      |   free(ptr)   |
+    \|/    \|, \|/    |               |     \|,   \|/  \|,
+_____________________|_______________|______________________
+      0x7f1c0de0  the object is gone. the pointer isn't.
+</pre></div>
+<p aria-hidden="true"><i style="--i:0">/</i><i style="--i:1">/</i><i style="--i:2"> </i><i style="--i:3">d</i><i style="--i:4">a</i><i style="--i:5">n</i><i style="--i:6">g</i><i style="--i:7">l</i><i style="--i:8">i</i><i style="--i:9">n</i><i style="--i:10">g</i><i style="--i:11"> </i><i style="--i:12">p</i><i style="--i:13">o</i><i style="--i:14">i</i><i style="--i:15">n</i><i style="--i:16">t</i><i style="--i:17">e</i><i style="--i:18">r</i><i style="--i:19">:</i><i style="--i:20"> </i><i style="--i:21">f</i><i style="--i:22">r</i><i style="--i:23">e</i><i style="--i:24">e</i><i style="--i:25">d</i><i style="--i:26">,</i><i style="--i:27"> </i><i style="--i:28">n</i><i style="--i:29">o</i><i style="--i:30">t</i><i style="--i:31"> </i><i style="--i:32">f</i><i style="--i:33">o</i><i style="--i:34">r</i><i style="--i:35">g</i><i style="--i:36">o</i><i style="--i:37">t</i><i style="--i:38">t</i><i style="--i:39">e</i><i style="--i:40">n</i><i style="--i:41"> </i><i class="cursor" style="--i:42"></i></p>
